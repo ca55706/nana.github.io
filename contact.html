@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home page">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>Nana Affram</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-pane">
+      <h1 class="page-title">Contact</h1>
+      <p class="subtitle">
+        
+      </p>
+
+      <div class="grid two">
+        <div class="card">
+          <div class="card-body">
+            <h3>Reach me at</h3>
+            <p style="color:var(--muted); margin: 0 0 10px;">
+              Email: <a href="#">naffram@nmsu.com</a><br />
+              LinkedIn: <a href="#">linkedin.com/in/nanaaffram</a><br />
+              GitHub: <a href="#">github.com/ca55706</a>
+            </p>
+            <div class="pill-row">
+
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <h3>Message Form </h3>
+            <p style="color:var(--muted); margin-top: 0;">
+              
+            </p>
+
+            <form>
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" />
+              </div>
+
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" />
+              </div>
+
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message..."></textarea>
+              </div>
+
+              <button class="button" type="button">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Nana Affram • Contact</small>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

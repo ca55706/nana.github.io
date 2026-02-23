@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home page">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>Nana Affram</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-pane">
+      <h1 class="page-title">Projects</h1>
+      <p class="subtitle">A few things I’ve built or worked on (with images/media).</p>
+
+      <div class="grid three">
+        <article class="card">
+          <img src="images/project1.jpg" alt="Screenshot of Project 1" />
+          <div class="card-body">
+            <h3>Las Cruces arsenic water research</h3>
+            <p>Led by researchers at New Mexico State University, the Las Cruces arsenic water research project 
+              examines arsenic sources and chemistry in regional aquifers. The project also develops practical 
+              treatment strategies to improve local drinking water safety.</p>
+            <div class="pill-row">
+              <span class="pill">Groundwater</span>
+              <span class="pill">Analytics</span>
+              <span class="pill">Solutions</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/project2.jpg" alt="Screenshot of Project 2" />
+          <div class="card-body">
+            <h3>Networking Lab Project</h3>
+            <p>Packet analysis using Wireshark involves capturing and examining network traffic to understand communication 
+              between devices. It includes analyzing protocols such as TCP, UDP, DNS, and IP to evaluate connectivity, performance,
+               and data flow. This process helps identify routing issues, latency, packet loss, and potential security concerns 
+               within a network.</p>
+            <div class="pill-row">
+              <span class="pill">Wireshark</span>
+              <span class="pill">TCP/IP</span>
+              <span class="pill">Analysis</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/hobby1.jpg" alt="Screenshot or image related to Project 3" />
+          <div class="card-body">
+            <h3>NMSU 2024 Thanksgiving BBQ Project</h3>
+            <p>All work and no play makes Jack a dull boy.</p>
+            <div class="pill-row">
+              <span class="pill">Togetherness</span>
+              <span class="pill">Teamwork</span>
+              <span class="pill">Fun</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="hr"></div>
+
+      <h2 style="margin:0 0 10px;">Video</h2>
+      <p style="margin:0 0 12px;color:var(--muted);">
+        YouTube video
+      </p>
+
+      <div class="card" style="padding:14px;">
+        <div style="position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--border);">
+          <iframe
+            title="Project demo video"
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Nana Affram • Projects</small>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
